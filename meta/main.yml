@@ -1,0 +1,18 @@
+galaxy_info:
+  role_name: guacamole
+  author: CyberSecurity Hub
+  description: Guacd deployment role
+  licence: MIT
+  min_ansible_version: 2.8.2
+  platforms:
+    - name: Debian
+      versions:
+        - all
+    - name: Ubuntu
+      versions:
+        - all
+dependencies:
+  - name: k3s
+    src: https://github.com/cyberrangecz/ansible-role-k3s.git
+    scm: git
+    version: v1.0.0

@@ -1,0 +1,15 @@
+---
+
+- name: copy helm chart
+  copy:
+    src: guacd
+    dest: /tmp/
+    directory_mode: yes
+
+- name: Deploy helm chart
+  kubernetes.core.helm:
+    name: guacd
+    kubeconfig: /etc/rancher/k3s/k3s.yaml
+    chart_ref: /tmp/guacd
+    release_namespace: guacd
+    create_namespace: true
