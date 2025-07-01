@@ -1,7 +1,7 @@
 name: guacd
 image:
   url: guacamole/guacd
-  tag: 1.5.5
+  tag: 1.6.0
 ports:
   - port: 4822
     protocol: TCP
